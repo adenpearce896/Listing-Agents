@@ -1,0 +1,1484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>How Does a Listing Agent Market Multifamily Properties With Complicated Rental Agreements and Tenant Issues?</title>
+<meta name="description" content="How does a listing agent market multifamily properties with complicated rental agreements and tenant issues? Learn about rental structure, lease review, rent control, tenant concerns, maintenance compliance, financial presentation, and investor marketing." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="http://janicehall.realestate/" />
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="https://media-production.lp-cdn.com/cdn-cgi/image/format=auto%2Cquality=85%2Cfit=scale-down%2Cwidth=1920/https://media-production.lp-cdn.com/media/fbbbd203-33f8-4687-8cc3-cacabfef8595" />
+<link rel="apple-touch-icon" href="https://media-production.lp-cdn.com/cdn-cgi/image/format=auto%2Cquality=85%2Cfit=scale-down%2Cwidth=1920/https://media-production.lp-cdn.com/media/fbbbd203-33f8-4687-8cc3-cacabfef8595" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="article" />
+<meta property="og:title" content="How Does a Listing Agent Market Multifamily Properties With Complicated Rental Agreements and Tenant Issues?" />
+<meta property="og:description" content="Selling a multifamily property can be more complicated than selling a single-family home. Learn how a professional listing agent prepares, markets, and negotiates." />
+<meta property="og:url" content="http://janicehall.realestate/" />
+<meta property="og:image" content="https://media-production.lp-cdn.com/cdn-cgi/image/format=auto%2Cquality=85%2Cfit=scale-down%2Cwidth=1920/https://media-production.lp-cdn.com/media/fbbbd203-33f8-4687-8cc3-cacabfef8595" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+/* ============================================================
+   ROOT / TOKENS
+   ============================================================ */
+:root{
+  --bg:#010101;
+  --bg-soft:#05090B;
+  --card:#0B1418;
+  --card-2:#0F1D22;
+  --accent:#2A5462;
+  --accent-2:#3E7C8F;
+  --accent-3:#6FB3C4;
+  --accent-glow:rgba(111,179,196,.22);
+  --white:#FEFEFE;
+  --text:#E9F0F2;
+  --muted:#9AACB4;
+  --border:rgba(111,179,196,.16);
+  --border-strong:rgba(111,179,196,.34);
+  --radius:20px;
+  --radius-sm:12px;
+  --maxw:1180px;
+  --shadow:0 24px 60px -20px rgba(0,0,0,.9);
+  --serif:'Playfair Display', Georgia, 'Times New Roman', serif;
+  --sans:'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* ============================================================
+   RESET
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  padding:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:var(--sans);
+  font-size:17px;
+  line-height:1.8;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  -webkit-tap-highlight-color:transparent;
+  overflow-x:hidden;
+  overflow-x:clip; /* preferred: does not break position:sticky */
+}
+img{max-width:100%;display:block;}
+a{color:var(--accent-3);text-decoration:none;}
+a:hover{color:var(--white);}
+
+/* Ambient background */
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  background:
+    radial-gradient(900px 620px at 10% -10%, rgba(42,84,98,.60), transparent 62%),
+    radial-gradient(760px 520px at 94% 6%, rgba(111,179,196,.10), transparent 60%),
+    radial-gradient(900px 760px at 50% 112%, rgba(42,84,98,.40), transparent 66%);
+}
+body::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  background-image:
+    linear-gradient(rgba(255,255,255,.022) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.022) 1px, transparent 1px);
+  background-size:64px 64px;
+  -webkit-mask-image:radial-gradient(circle at 50% 0%, #000 0%, transparent 72%);
+  mask-image:radial-gradient(circle at 50% 0%, #000 0%, transparent 72%);
+}
+
+/* ============================================================
+   LAYOUT HELPERS
+   ============================================================ */
+.wrap{
+  width:100%;
+  max-width:var(--maxw);
+  margin:0 auto;
+  padding:0 24px;
+  position:relative;
+  z-index:1;
+}
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:60;
+  background:rgba(1,1,1,.72);
+  backdrop-filter:blur(18px) saturate(140%);
+  -webkit-backdrop-filter:blur(18px) saturate(140%);
+  border-bottom:1px solid rgba(111,179,196,.12);
+  transition:background .35s ease, border-color .35s ease, box-shadow .35s ease;
+}
+.site-header.scrolled{
+  background:rgba(1,1,1,.92);
+  border-bottom-color:rgba(111,179,196,.26);
+  box-shadow:0 14px 40px -24px rgba(0,0,0,1);
+}
+.progress-track{
+  position:absolute;
+  left:0;
+  bottom:-1px;
+  width:100%;
+  height:2px;
+  background:transparent;
+}
+.progress-track span{
+  display:block;
+  height:100%;
+  width:0%;
+  background:linear-gradient(90deg, var(--accent) 0%, var(--accent-3) 55%, var(--white) 100%);
+  box-shadow:0 0 14px var(--accent-glow);
+  transition:width .12s linear;
+}
+.nav-wrap{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  padding:14px 24px;
+  max-width:var(--maxw);
+  margin:0 auto;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  min-width:0;
+  flex:0 1 auto;
+}
+.brand img{
+  height:44px;
+  width:auto;
+  max-width:180px;
+  object-fit:contain;
+  border-radius:6px;
+  filter:brightness(1.06);
+  flex:none; /* never shrink the logo */
+}
+.brand-text{
+  display:flex;
+  flex-direction:column;
+  line-height:1.25;
+  min-width:0;
+}
+.brand-text strong{
+  font-family:var(--serif);
+  font-size:15px;
+  font-weight:600;
+  color:var(--white);
+  letter-spacing:.2px;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
+.brand-text small{
+  font-size:11px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted);
+  font-weight:500;
+}
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:26px;
+  list-style:none;
+  margin:0;
+  padding:0;
+}
+.nav-links a{
+  font-size:13px;
+  font-weight:500;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  color:var(--muted);
+  transition:color .25s ease;
+}
+.nav-links a:hover{color:var(--white);}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  font-family:var(--sans);
+  font-size:13.5px;
+  font-weight:700;
+  letter-spacing:.04em;
+  padding:13px 24px;
+  border-radius:999px;
+  border:1px solid transparent;
+  cursor:pointer;
+  transition:transform .25s cubic-bezier(.2,.8,.3,1), box-shadow .3s ease, background .3s ease, color .3s ease, border-color .3s ease;
+  white-space:nowrap;
+  flex:none;
+}
+.btn-primary{
+  background:var(--white);
+  color:#05100F;
+  box-shadow:0 12px 34px -14px rgba(254,254,254,.55);
+}
+.btn-primary:hover{
+  transform:translateY(-2px);
+  background:var(--white);
+  color:#05100F;
+  box-shadow:0 18px 42px -14px rgba(254,254,254,.7);
+}
+.btn-ghost{
+  background:rgba(42,84,98,.32);
+  color:var(--text);
+  border-color:var(--border-strong);
+  backdrop-filter:blur(8px);
+}
+.btn-ghost:hover{
+  transform:translateY(-2px);
+  background:rgba(62,124,143,.42);
+  color:var(--white);
+  border-color:var(--accent-3);
+}
+.btn svg{width:16px;height:16px;flex:none;}
+
+/* ============================================================
+   HERO
+   ============================================================ */
+.hero{
+  position:relative;
+  padding:84px 0 56px;
+  z-index:1;
+  overflow:hidden; /* contain the big glow on small screens */
+}
+.hero::before{
+  content:"";
+  position:absolute;
+  top:-180px;
+  left:50%;
+  transform:translateX(-50%);
+  width:820px;
+  height:520px;
+  background:radial-gradient(circle, rgba(42,84,98,.55) 0%, transparent 68%);
+  filter:blur(30px);
+  pointer-events:none;
+  z-index:-1;
+  animation:floatGlow 12s ease-in-out infinite;
+}
+@keyframes floatGlow{
+  0%,100%{transform:translateX(-50%) translateY(0) scale(1);opacity:.85;}
+  50%{transform:translateX(-50%) translateY(26px) scale(1.07);opacity:1;}
+}
+.eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-size:11.5px;
+  font-weight:700;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--accent-3);
+  padding:9px 18px;
+  border:1px solid var(--border-strong);
+  border-radius:999px;
+  background:rgba(42,84,98,.28);
+  backdrop-filter:blur(10px);
+  margin-bottom:28px;
+  max-width:100%;
+  white-space:normal;
+  line-height:1.4;
+}
+.eyebrow::before{
+  content:"";
+  flex:none;
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  background:var(--accent-3);
+  box-shadow:0 0 12px var(--accent-3);
+  animation:pulseDot 2.2s ease-in-out infinite;
+}
+@keyframes pulseDot{
+  0%,100%{opacity:1;transform:scale(1);}
+  50%{opacity:.35;transform:scale(.7);}
+}
+.hero h1{
+  font-family:var(--serif);
+  font-size:clamp(30px, 5.2vw, 58px);
+  line-height:1.14;
+  font-weight:600;
+  letter-spacing:-.5px;
+  margin:0 0 26px;
+  color:var(--white);
+  max-width:960px;
+  overflow-wrap:break-word;
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(105deg, var(--accent-3) 0%, #BFE6EF 45%, var(--white) 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
+  color:transparent;
+}
+.hero-meta{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:12px 22px;
+  font-size:13.5px;
+  color:var(--muted);
+  letter-spacing:.02em;
+  padding-top:22px;
+  border-top:1px solid rgba(111,179,196,.14);
+  max-width:960px;
+}
+.hero-meta span{display:inline-flex;align-items:center;gap:8px;}
+.hero-meta svg{width:15px;height:15px;color:var(--accent-3);flex:none;}
+.hero-meta .dot{
+  width:4px;height:4px;border-radius:50%;
+  background:var(--accent-2);display:inline-block;flex:none;
+}
+
+/* ============================================================
+   ARTICLE LAYOUT
+   ============================================================ */
+.layout{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 320px;
+  gap:52px;
+  align-items:start;
+  padding-bottom:80px;
+  position:relative;
+  z-index:1;
+}
+
+/* Lead paragraph */
+.lead{
+  font-size:clamp(17.5px, 2vw, 20px);
+  line-height:1.82;
+  color:#D6E2E6;
+  font-weight:400;
+  margin:0 0 26px;
+}
+.lead strong{color:var(--white);font-weight:600;}
+
+/* Paragraphs */
+.content p{
+  margin:0 0 22px;
+  color:#C8D6DB;
+  font-size:17px;
+  line-height:1.85;
+  overflow-wrap:break-word;
+}
+.content p:last-child{margin-bottom:0;}
+.content p a{
+  color:var(--accent-3);
+  font-weight:600;
+  border-bottom:1px solid rgba(111,179,196,.4);
+  transition:color .25s ease, border-color .25s ease, background .25s ease;
+  padding:0 1px;
+  border-radius:2px;
+  word-break:break-word;
+}
+.content p a:hover{
+  color:var(--white);
+  border-bottom-color:var(--white);
+  background:rgba(111,179,196,.12);
+}
+
+/* Section blocks */
+.block{
+  position:relative;
+  background:linear-gradient(160deg, rgba(11,20,24,.92) 0%, rgba(15,29,34,.78) 100%);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:38px 38px 34px;
+  margin:0 0 30px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+  transition:border-color .4s ease, transform .4s cubic-bezier(.2,.8,.3,1);
+}
+.block::before{
+  content:"";
+  position:absolute;
+  top:0;left:0;
+  width:100%;height:1px;
+  background:linear-gradient(90deg, transparent, rgba(111,179,196,.55), transparent);
+  opacity:.7;
+}
+.block::after{
+  content:"";
+  position:absolute;
+  top:-60px;right:-60px;
+  width:200px;height:200px;
+  border-radius:50%;
+  background:radial-gradient(circle, rgba(42,84,98,.55), transparent 70%);
+  filter:blur(18px);
+  pointer-events:none;
+  opacity:.6;
+  transition:opacity .45s ease;
+}
+.block:hover{
+  border-color:var(--border-strong);
+  transform:translateY(-3px);
+}
+.block:hover::after{opacity:1;}
+
+.block-head{
+  display:flex;
+  align-items:flex-start;
+  gap:18px;
+  margin-bottom:22px;
+  position:relative;
+  z-index:1;
+}
+.block-num{
+  flex:none;
+  font-family:var(--serif);
+  font-size:13px;
+  font-weight:600;
+  letter-spacing:.08em;
+  color:var(--accent-3);
+  padding:7px 12px;
+  border:1px solid var(--border-strong);
+  border-radius:10px;
+  background:rgba(42,84,98,.30);
+  line-height:1;
+  margin-top:6px;
+}
+.block-head h2{
+  font-family:var(--serif);
+  font-size:clamp(21px, 2.6vw, 29px);
+  font-weight:600;
+  line-height:1.3;
+  letter-spacing:-.2px;
+  color:var(--white);
+  margin:0;
+  overflow-wrap:break-word;
+}
+.block > p{
+  position:relative;
+  z-index:1;
+}
+
+/* ============================================================
+   FAQ
+   ============================================================ */
+.faq-list{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  position:relative;
+  z-index:1;
+}
+.faq-item{
+  border:1px solid var(--border);
+  border-radius:var(--radius-sm);
+  background:rgba(5,9,11,.6);
+  overflow:hidden;
+  transition:border-color .3s ease, background .3s ease;
+}
+.faq-item[open]{
+  border-color:var(--border-strong);
+  background:rgba(42,84,98,.16);
+}
+.faq-item summary{
+  list-style:none;
+  cursor:pointer;
+  padding:19px 22px;
+  font-size:16px;
+  font-weight:600;
+  color:var(--white);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  line-height:1.5;
+  transition:color .25s ease;
+  overflow-wrap:break-word;
+}
+.faq-item summary::-webkit-details-marker{display:none;}
+.faq-item summary::after{
+  content:"";
+  flex:none;
+  width:11px;
+  height:11px;
+  border-right:2px solid var(--accent-3);
+  border-bottom:2px solid var(--accent-3);
+  transform:rotate(45deg);
+  transition:transform .35s cubic-bezier(.2,.8,.3,1);
+  margin-top:-4px;
+}
+.faq-item[open] summary::after{transform:rotate(-135deg);margin-top:2px;}
+.faq-item summary:hover{color:var(--accent-3);}
+.faq-body{
+  padding:0 22px 20px;
+  color:#C8D6DB;
+  font-size:16px;
+  line-height:1.8;
+  animation:faqFade .4s ease;
+}
+@keyframes faqFade{
+  from{opacity:0;transform:translateY(-6px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* ============================================================
+   SIDEBAR
+   ============================================================ */
+.sidebar{
+  position:sticky;
+  top:96px;
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+  min-width:0;
+}
+.side-card{
+  background:linear-gradient(160deg, rgba(42,84,98,.34) 0%, rgba(11,20,24,.92) 100%);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:26px 24px;
+  box-shadow:var(--shadow);
+  position:relative;
+  overflow:hidden;
+}
+.side-card::before{
+  content:"";
+  position:absolute;
+  top:0;left:0;right:0;
+  height:1px;
+  background:linear-gradient(90deg, transparent, rgba(111,179,196,.6), transparent);
+}
+.side-card h3{
+  font-family:var(--serif);
+  font-size:19px;
+  font-weight:600;
+  color:var(--white);
+  margin:0 0 16px;
+  letter-spacing:-.1px;
+}
+.side-card .side-label{
+  font-size:10.5px;
+  font-weight:700;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--accent-3);
+  margin-bottom:10px;
+  display:block;
+}
+.side-contact{
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+  margin:0 0 20px;
+  padding:0;
+  list-style:none;
+}
+.side-contact li{
+  display:flex;
+  gap:12px;
+  align-items:flex-start;
+  font-size:14px;
+  line-height:1.55;
+  color:#C8D6DB;
+  overflow-wrap:break-word;
+}
+.side-contact svg{
+  width:16px;height:16px;
+  flex:none;
+  margin-top:3px;
+  color:var(--accent-3);
+}
+.side-contact a{color:#DDE9ED;font-weight:500;transition:color .25s ease;word-break:break-word;}
+.side-contact a:hover{color:var(--white);}
+.side-card .btn{width:100%;}
+
+.toc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:2px;}
+.toc a{
+  display:block;
+  font-size:13.5px;
+  line-height:1.5;
+  padding:9px 12px;
+  border-radius:9px;
+  color:var(--muted);
+  border-left:2px solid transparent;
+  transition:color .25s ease, background .25s ease, border-color .25s ease, padding-left .25s ease;
+}
+.toc a:hover{
+  color:var(--white);
+  background:rgba(42,84,98,.35);
+  border-left-color:var(--accent-3);
+  padding-left:16px;
+}
+
+/* ============================================================
+   RELATED / INTERLINK SECTION
+   ============================================================ */
+.related-section{
+  position:relative;
+  z-index:1;
+  padding:0 0 84px;
+}
+.related-head{
+  text-align:center;
+  max-width:680px;
+  margin:0 auto 34px;
+}
+.related-head h2{
+  font-family:var(--serif);
+  font-size:clamp(24px, 3.2vw, 36px);
+  font-weight:600;
+  color:var(--white);
+  margin:0 0 12px;
+  letter-spacing:-.3px;
+  line-height:1.24;
+}
+.related-head p{
+  color:var(--muted);
+  font-size:16px;
+  line-height:1.8;
+  margin:0;
+}
+
+.related-card{
+  display:flex;
+  align-items:center;
+  gap:26px;
+  padding:34px 38px;
+  border-radius:24px;
+  border:1px solid var(--border-strong);
+  background:linear-gradient(120deg, rgba(42,84,98,.60) 0%, rgba(11,20,24,.96) 55%, rgba(15,29,34,.92) 100%);
+  box-shadow:0 30px 70px -30px rgba(0,0,0,1);
+  position:relative;
+  overflow:hidden;
+  text-decoration:none;
+  transition:transform .45s cubic-bezier(.2,.8,.3,1), border-color .4s ease, box-shadow .45s ease;
+}
+.related-card::before{
+  content:"";
+  position:absolute;
+  top:-120px;
+  right:-60px;
+  width:320px;
+  height:320px;
+  border-radius:50%;
+  background:radial-gradient(circle, rgba(111,179,196,.30), transparent 68%);
+  filter:blur(26px);
+  opacity:.7;
+  transition:opacity .5s ease;
+  pointer-events:none;
+}
+.related-card::after{
+  content:"";
+  position:absolute;
+  top:0;left:0;right:0;
+  height:1px;
+  background:linear-gradient(90deg, transparent, rgba(111,179,196,.7), transparent);
+  opacity:.8;
+}
+.related-card:hover{
+  transform:translateY(-6px);
+  border-color:var(--accent-3);
+  box-shadow:0 40px 90px -34px rgba(0,0,0,1), 0 0 0 1px rgba(111,179,196,.25);
+}
+.related-card:hover::before{opacity:1;}
+.related-card:hover .related-arrow{
+  transform:translateX(6px);
+  background:var(--white);
+  color:#05100F;
+  border-color:var(--white);
+}
+.related-card:hover .related-title{color:var(--white);}
+
+.related-thumb{
+  flex:none;
+  width:64px;
+  height:64px;
+  border-radius:18px;
+  display:grid;
+  place-items:center;
+  background:rgba(42,84,98,.55);
+  border:1px solid var(--border-strong);
+  color:var(--accent-3);
+  position:relative;
+  z-index:1;
+  box-shadow:inset 0 0 24px rgba(111,179,196,.12);
+}
+.related-thumb svg{width:28px;height:28px;}
+
+.related-body{
+  display:flex;
+  flex-direction:column;
+  gap:9px;
+  flex:1 1 auto;
+  min-width:0;
+  position:relative;
+  z-index:1;
+}
+.related-label{
+  font-size:10.5px;
+  font-weight:700;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--accent-3);
+}
+.related-title{
+  font-family:var(--serif);
+  font-size:clamp(18px, 2.2vw, 25px);
+  font-weight:600;
+  line-height:1.32;
+  color:#EAF2F4;
+  letter-spacing:-.2px;
+  transition:color .3s ease;
+  overflow-wrap:break-word;
+}
+.related-desc{
+  font-size:14.5px;
+  line-height:1.7;
+  color:var(--muted);
+  max-width:720px;
+}
+.related-arrow{
+  flex:none;
+  width:52px;
+  height:52px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  border:1px solid var(--border-strong);
+  background:rgba(42,84,98,.45);
+  color:var(--white);
+  position:relative;
+  z-index:1;
+  transition:transform .4s cubic-bezier(.2,.8,.3,1), background .35s ease, color .35s ease, border-color .35s ease;
+}
+.related-arrow svg{width:20px;height:20px;}
+
+/* ============================================================
+   MAP SECTION
+   ============================================================ */
+.map-section{
+  position:relative;
+  z-index:1;
+  padding:10px 0 90px;
+}
+.map-head{
+  text-align:center;
+  max-width:700px;
+  margin:0 auto 40px;
+}
+.map-head .eyebrow{margin-bottom:20px;}
+.map-head h2{
+  font-family:var(--serif);
+  font-size:clamp(26px, 3.6vw, 40px);
+  font-weight:600;
+  line-height:1.24;
+  color:var(--white);
+  margin:0 0 16px;
+  letter-spacing:-.4px;
+}
+.map-head p{
+  color:var(--muted);
+  font-size:16.5px;
+  line-height:1.8;
+  margin:0;
+}
+.map-frame{
+  position:relative;
+  border-radius:var(--radius);
+  overflow:hidden;
+  border:1px solid var(--border-strong);
+  box-shadow:0 30px 70px -30px rgba(0,0,0,1), 0 0 0 1px rgba(111,179,196,.06) inset;
+  background:var(--card);
+  line-height:0;
+}
+.map-frame::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  border-radius:var(--radius);
+  pointer-events:none;
+  z-index:2;
+  box-shadow:inset 0 0 0 1px rgba(111,179,196,.22);
+}
+.map-frame iframe{
+  width:100%;
+  height:470px;
+  border:0;
+  display:block;
+  filter:grayscale(.35) contrast(1.05) brightness(.92);
+  transition:filter .5s ease;
+}
+.map-frame:hover iframe{filter:grayscale(0) contrast(1) brightness(1);}
+
+/* ============================================================
+   CTA STRIP
+   ============================================================ */
+.cta-strip{
+  position:relative;
+  z-index:1;
+  padding:0 0 90px;
+}
+.cta-inner{
+  background:linear-gradient(135deg, rgba(42,84,98,.55) 0%, rgba(11,20,24,.95) 60%);
+  border:1px solid var(--border-strong);
+  border-radius:26px;
+  padding:52px 46px;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+  box-shadow:0 30px 80px -30px rgba(0,0,0,1);
+}
+.cta-inner::before{
+  content:"";
+  position:absolute;
+  top:-140px;
+  left:50%;
+  transform:translateX(-50%);
+  width:560px;
+  height:340px;
+  background:radial-gradient(circle, rgba(111,179,196,.35), transparent 68%);
+  filter:blur(40px);
+  pointer-events:none;
+}
+.cta-inner h2{
+  font-family:var(--serif);
+  font-size:clamp(24px, 3.2vw, 36px);
+  font-weight:600;
+  color:var(--white);
+  margin:0 0 14px;
+  letter-spacing:-.3px;
+  position:relative;
+}
+.cta-inner p{
+  color:#C8D6DB;
+  font-size:16.5px;
+  line-height:1.8;
+  max-width:620px;
+  margin:0 auto 30px;
+  position:relative;
+}
+.cta-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:14px;
+  justify-content:center;
+  position:relative;
+}
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+.site-footer{
+  position:relative;
+  z-index:1;
+  border-top:1px solid rgba(111,179,196,.14);
+  background:rgba(3,7,9,.75);
+  padding:56px 0 34px;
+}
+.footer-grid{
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr;
+  gap:40px;
+  margin-bottom:40px;
+}
+.footer-brand img{height:46px;width:auto;max-width:200px;object-fit:contain;margin-bottom:18px;border-radius:6px;}
+.footer-brand p{
+  color:var(--muted);
+  font-size:14.5px;
+  line-height:1.75;
+  margin:0;
+  max-width:340px;
+}
+.footer-col h4{
+  font-size:11px;
+  font-weight:700;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--accent-3);
+  margin:0 0 18px;
+}
+.footer-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px;}
+.footer-col li{font-size:14.5px;line-height:1.6;color:var(--muted);}
+.footer-col a{color:#C8D6DB;transition:color .25s ease;word-break:break-word;}
+.footer-col a:hover{color:var(--white);}
+.footer-bottom{
+  border-top:1px solid rgba(111,179,196,.12);
+  padding-top:24px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  justify-content:space-between;
+  align-items:center;
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* ============================================================
+   REVEAL ANIMATION
+   ============================================================ */
+.reveal{
+  opacity:0;
+  transform:translateY(28px);
+  transition:opacity .8s cubic-bezier(.2,.8,.3,1), transform .8s cubic-bezier(.2,.8,.3,1);
+  will-change:opacity, transform;
+}
+.reveal.in{
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* ============================================================
+   RESPONSIVE — TABLET
+   ============================================================ */
+@media (max-width:1024px){
+  .layout{
+    grid-template-columns:minmax(0,1fr);
+    gap:40px;
+  }
+  .sidebar{
+    position:static;
+    order:2;
+  }
+  .toc-card{display:none;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+
+/* ============================================================
+   RESPONSIVE — SMALL TABLET / LARGE PHONE
+   ============================================================ */
+@media (max-width:820px){
+  .nav-links{display:none;}
+  .nav-wrap{padding:12px 20px;gap:14px;}
+  .brand img{height:38px;max-width:150px;}
+  .brand-text strong{font-size:13.5px;white-space:normal;line-height:1.2;}
+  .hero{padding:58px 0 40px;}
+  .block{padding:28px 22px 26px;border-radius:16px;}
+  .block-head{gap:12px;flex-direction:column;margin-bottom:18px;}
+  .block-num{margin-top:0;}
+  .cta-inner{padding:38px 24px;border-radius:20px;}
+  .map-frame iframe{height:360px;}
+  .related-card{flex-direction:column;align-items:flex-start;gap:20px;padding:28px 24px;}
+  .related-body{width:100%;flex:1 1 auto;}
+  .related-arrow{width:46px;height:46px;align-self:flex-end;}
+}
+
+/* ============================================================
+   RESPONSIVE — PHONE
+   ============================================================ */
+@media (max-width:600px){
+  body{font-size:16px;}
+  .wrap{padding:0 16px;}
+  .nav-wrap{padding:11px 16px;gap:10px;}
+  .brand{gap:10px;}
+  .brand img{height:34px;max-width:130px;}
+  .brand-text strong{font-size:13px;white-space:normal;line-height:1.2;}
+  .brand-text small{display:none;}
+
+  /* Phone button becomes icon-only so the header never overflows */
+  .nav-wrap > .btn-primary{padding:11px 13px;gap:0;}
+  .nav-wrap > .btn-primary .btn-phone-text{display:none;}
+
+  .btn{padding:12px 20px;font-size:12.5px;}
+  .hero h1{font-size:clamp(26px, 7.5vw, 34px);line-height:1.22;}
+  .hero-meta{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:8px;
+    font-size:12.5px;
+  }
+  .hero-meta .dot{display:none;}
+
+  .content p, .lead{font-size:16px;line-height:1.8;}
+  .block{padding:24px 18px 22px;border-radius:14px;}
+  .block-head h2{font-size:20px;}
+  .faq-item summary{font-size:15px;padding:16px 18px;}
+  .faq-body{padding:0 18px 18px;font-size:15px;}
+
+  .map-frame iframe{height:300px;}
+  .footer-grid{grid-template-columns:1fr;gap:32px;}
+  .cta-actions{flex-direction:column;}
+  .cta-actions .btn{width:100%;}
+  .footer-bottom{flex-direction:column;align-items:flex-start;text-align:left;}
+
+  .related-card{padding:24px 20px;border-radius:20px;gap:16px;}
+  .related-thumb{width:54px;height:54px;border-radius:15px;}
+  .related-thumb svg{width:24px;height:24px;}
+  .related-desc{font-size:14px;}
+  .related-arrow{width:44px;height:44px;}
+  .related-arrow svg{width:18px;height:18px;}
+}
+
+/* ============================================================
+   RESPONSIVE — VERY SMALL PHONE (≤ 380px)
+   ============================================================ */
+@media (max-width:380px){
+  .brand img{height:30px;max-width:100px;}
+  .brand-text strong{font-size:11.5px;}
+  .nav-wrap > .btn-primary{padding:10px 11px;}
+  .hero h1{font-size:clamp(23px, 7vw, 30px);}
+}
+
+/* ============================================================
+   REDUCED MOTION
+   ============================================================ */
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  .reveal{opacity:1;transform:none;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- ============================ HEADER ============================ -->
+<header class="site-header" id="siteHeader">
+  <div class="progress-track"><span id="progress"></span></div>
+  <div class="nav-wrap">
+    <a class="brand" href="http://janicehall.realestate/" aria-label="Weichert, Realtors, Janice Hall, Broker / Salesperson">
+      <img src="https://media-production.lp-cdn.com/cdn-cgi/image/format=auto%2Cquality=85%2Cfit=scale-down%2Cwidth=1920/https://media-production.lp-cdn.com/media/fbbbd203-33f8-4687-8cc3-cacabfef8595" alt="Weichert, Realtors, Janice Hall, Broker / Salesperson" />
+      <span class="brand-text">
+        <strong>Weichert, Realtors</strong>
+        <small>Janice Hall, Broker</small>
+      </span>
+    </a>
+
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="#rental-structure">Rental Structure</a></li>
+        <li><a href="#rent-control">Rent Control</a></li>
+        <li><a href="#financials">Financials</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#related">Related</a></li>
+        <li><a href="#find-us">Find Us</a></li>
+      </ul>
+    </nav>
+
+    <a class="btn btn-primary" href="tel:+12012328577" aria-label="Call (201) 232-8577">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span class="btn-phone-text">(201) 232-8577</span>
+    </a>
+  </div>
+</header>
+
+<main>
+
+<!-- ============================ HERO ============================ -->
+<section class="hero">
+  <div class="wrap">
+    <span class="eyebrow reveal">Multifamily Property Marketing</span>
+    <h1 class="reveal">How Does a <em>Listing Agent</em> Market Multifamily Properties With Complicated Rental Agreements and Tenant Issues?</h1>
+    <div class="hero-meta reveal">
+      <span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        Janice Hall, Broker / Salesperson
+      </span>
+      <span class="dot"></span>
+      <span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Jersey City, NJ
+      </span>
+      <span class="dot"></span>
+      <span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        10 min read
+      </span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ MAIN LAYOUT ============================ -->
+<div class="wrap">
+  <div class="layout">
+
+    <!-- ==================== ARTICLE ==================== -->
+    <article class="content">
+
+      <!-- Intro -->
+      <p class="lead reveal"><a href="https://maps.app.goo.gl/nzSacjcNiYgdWyYt7" target="_blank" rel="noopener">Selling a multifamily property</a> can be more complicated than selling a single-family home. Multiple leases, tenant concerns, rental income, maintenance records, and legal requirements can affect the entire transaction. Buyers want accurate information before making an offer. Sellers also want to protect their investment and avoid unnecessary delays.</p>
+
+      <p class="lead reveal">A professional Listing Agent in Jersey City NJ helps sellers organize property information and develop an effective marketing strategy. The process involves understanding rental agreements, reviewing tenant records, presenting financial information, and attracting qualified investors. With the right approach, owners can make their properties more appealing while reducing confusion during negotiations.</p>
+
+      <!-- 01 -->
+      <section class="block reveal" id="rental-structure">
+        <div class="block-head">
+          <span class="block-num">01</span>
+          <h2>Understanding the Property's Rental Structure</h2>
+        </div>
+        <p>Before marketing a multifamily property, an agent must understand how the building operates. Some properties have long-term tenants, while others have month-to-month agreements. Certain buildings may also have vacant units or leases with special conditions. Each arrangement can affect the property's value and appeal.</p>
+        <p>A Listing Agent reviews the available rental information with the seller. This includes the number of occupied units, monthly rent, lease expiration dates, security deposits, and renewal conditions. The agent also checks whether rental information matches the owner's current records.</p>
+        <p>This preparation helps prevent inaccurate advertising. It also allows potential buyers to understand what they are purchasing. Weichert, Realtors, Janice Hall, Broker / Salesperson can help sellers organize important details before the property reaches the market.</p>
+      </section>
+
+      <!-- 02 -->
+      <section class="block reveal" id="lease-agreements">
+        <div class="block-head">
+          <span class="block-num">02</span>
+          <h2>Reviewing Lease Agreements and Tenant Obligations</h2>
+        </div>
+        <p>Rental agreements are important documents in a multifamily property sale. They explain the relationship between the owner and each tenant. Buyers need to understand current lease terms before deciding whether the property meets their investment goals.</p>
+        <p>A Listing Agent should help collect complete copies of existing leases. These documents may explain rent amounts, renewal dates, maintenance duties, pet rules, parking arrangements, and other conditions. Verbal agreements should also be discussed with the seller and reviewed by an attorney when necessary.</p>
+        <p>Missing or unclear lease information can create uncertainty during negotiations. Therefore, sellers should prepare accurate records before scheduling property tours. A Buyer's Agent may also request additional information during the due diligence period.</p>
+        <p>Clear lease documentation helps buyers evaluate the property's current obligations and future income potential.</p>
+      </section>
+
+      <!-- 03 -->
+      <section class="block reveal" id="rent-control">
+        <div class="block-head">
+          <span class="block-num">03</span>
+          <h2>Checking Rent Control and Local Rental Requirements</h2>
+        </div>
+        <p>Local rental rules can have a major effect on multifamily property marketing. In Jersey City, certain rental properties fall under the city's Rent Control Ordinance. These rules can affect rent increases and other landlord responsibilities.</p>
+        <p>The City of Jersey City launched a rent control property map in September 2026. Its initial audit identified more than 1,700 properties containing over 20,000 residential units. However, the city describes the map as a preliminary inventory rather than a final determination of rent control status. Sellers should verify their property's status with the Office of Landlord/Tenant Relations.</p>
+        <p>A Real Estate Broker can help sellers identify questions that need attention before marketing. However, an attorney or qualified professional should explain the legal effects of specific rental rules.</p>
+        <p>Understanding local requirements helps prevent misleading income projections and unexpected questions from buyers.</p>
+      </section>
+
+      <!-- 04 -->
+      <section class="block reveal" id="tenant-concerns">
+        <div class="block-head">
+          <span class="block-num">04</span>
+          <h2>Managing Tenant Concerns Before Property Showings</h2>
+        </div>
+        <p>Occupied multifamily properties require careful planning. Tenants have their own schedules, privacy concerns, and legal rights. Poor communication can make showings difficult and create tension between owners and residents.</p>
+        <p>A Listing Agent should work with the seller to establish a clear showing plan. The schedule should respect applicable notice requirements and tenant rights. Sellers should communicate planned visits in advance and explain why buyers need access.</p>
+        <p>Some tenants may worry about new ownership or changes to their rental agreements. Others may have concerns about maintenance or privacy. The seller should avoid making promises about future arrangements without proper legal guidance.</p>
+        <p>A professional agent can help maintain respectful communication. This approach makes property visits easier and allows buyers to inspect the building without creating unnecessary conflict.</p>
+      </section>
+
+      <!-- 05 -->
+      <section class="block reveal" id="maintenance">
+        <div class="block-head">
+          <span class="block-num">05</span>
+          <h2>Addressing Maintenance Issues and Property Compliance</h2>
+        </div>
+        <p>Maintenance problems can influence buyer interest and property value. Multifamily buildings may have concerns involving plumbing, electrical systems, heating, roofing, common areas, or building safety. Buyers may also ask about permits and completed repairs.</p>
+        <p>A seller should gather available inspection reports, repair invoices, permits, and maintenance records. These documents provide useful information about the building's condition. They also help answer questions that may arise during buyer inspections.</p>
+        <p>New Jersey has requirements for lead-based paint inspections in certain rental dwellings. The state Department of Community Affairs explains that applicable lead-safe certificates and related documents must be provided to prospective owners during a real estate transaction. Sellers should confirm which requirements apply to their property and obtain qualified guidance.</p>
+        <p>A Jersey City Real Estate Agent can help organize property information. However, inspections and legal compliance questions should be handled by the appropriate professionals.</p>
+      </section>
+
+      <!-- 06 -->
+      <section class="block reveal" id="financials">
+        <div class="block-head">
+          <span class="block-num">06</span>
+          <h2>Presenting Rental Income and Financial Performance</h2>
+        </div>
+        <p>Investors often evaluate multifamily properties based on their income potential. Therefore, accurate financial information is essential for effective marketing. Buyers want to understand current rental income, operating expenses, vacancy levels, and recurring maintenance costs.</p>
+        <p>Sellers should prepare rent records, utility bills, insurance documents, property tax information, and available expense statements. These records help buyers understand how the building performs financially.</p>
+        <p>A Listing Agent can organize this information into a clear presentation. The agent should distinguish actual rental income from estimated future income. Buyers should not be given unsupported promises about higher rents or guaranteed returns.</p>
+        <p>A Multifamily Realtor understands that investment buyers often examine a property's financial history closely. Providing accurate records can make the property easier to evaluate and help attract serious offers.</p>
+      </section>
+
+      <!-- 07 -->
+      <section class="block reveal" id="marketing-strategy">
+        <div class="block-head">
+          <span class="block-num">07</span>
+          <h2>Developing a Marketing Strategy for Multifamily Buyers</h2>
+        </div>
+        <p>Multifamily properties appeal to different types of buyers. Some investors want steady rental income. Others look for long-term appreciation or opportunities to improve property operations. Marketing should address these interests without exaggerating the property's benefits.</p>
+        <p>A Listing Agent can create a strategy based on the property's size, location, occupancy, condition, and financial records. Professional photography can showcase the exterior, individual units, common spaces, and useful building features.</p>
+        <p>Online property listings should describe the number of units, current occupancy, available amenities, and other verified details. Marketing materials should also explain whether rental agreements are included in the sale.</p>
+        <p>A Condo Realtor may focus on different buyer priorities when marketing individual residential units. Multifamily marketing requires a broader investment-focused approach. The goal is to present a complete picture of the property's current operation and potential.</p>
+      </section>
+
+      <!-- 08 -->
+      <section class="block reveal" id="negotiations">
+        <div class="block-head">
+          <span class="block-num">08</span>
+          <h2>Handling Buyer Questions and Complex Negotiations</h2>
+        </div>
+        <p>Qualified buyers often have detailed questions about rental agreements and tenant responsibilities. They may ask about lease renewals, unpaid rent, security deposits, maintenance complaints, or vacant units.</p>
+        <p>A Listing Agent should help the seller provide consistent and accurate information. Buyers may also request financial documents or additional records during due diligence. Any sensitive tenant information should be handled with care and shared only through appropriate channels.</p>
+        <p>Negotiations can become more challenging when buyers discover lease disputes or unexpected expenses. They may request repairs, additional documentation, or changes to the purchase terms.</p>
+        <p>The seller's attorney should review legal concerns and contract changes. A skilled Real Estate Broker can coordinate communication and help both sides stay informed during the process. Clear responses can reduce confusion and support smoother negotiations.</p>
+      </section>
+
+      <!-- 09 -->
+      <section class="block reveal" id="representation">
+        <div class="block-head">
+          <span class="block-num">09</span>
+          <h2>Why Professional Representation Matters When Selling Multifamily Properties</h2>
+        </div>
+        <p>Selling a rental building requires more than placing an advertisement online. Owners must present accurate information while managing tenant concerns and buyer expectations. A knowledgeable agent can help organize the process and identify potential problems before they become major obstacles.</p>
+        <p>An experienced Listing Agent in Jersey City NJ understands the importance of local market knowledge and clear communication. The agent can help sellers prepare documents, coordinate showings, present rental information, and communicate with interested buyers.</p>
+        <p>Weichert, Realtors, Janice Hall, Broker / Salesperson can guide sellers through important marketing and transaction steps. Having professional support can also make it easier to work with attorneys, inspectors, title companies, and other professionals.</p>
+        <p>Choosing the right representation can help property owners approach the sale with a more organized plan.</p>
+      </section>
+
+      <!-- 10 FAQ -->
+      <section class="block reveal" id="faq">
+        <div class="block-head">
+          <span class="block-num">10</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <div class="faq-list">
+
+          <details class="faq-item">
+            <summary>1. Why are rental agreements important when selling a multifamily property?</summary>
+            <div class="faq-body">Rental agreements explain tenant rights, rental amounts, lease periods, and owner responsibilities. Buyers review these details to understand the property's current income and obligations.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>2. Can a multifamily property be sold while tenants still occupy the units?</summary>
+            <div class="faq-body">Yes. A property can generally be marketed and sold with existing tenants. However, sellers must follow applicable lease terms, tenant protections, and showing requirements.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>3. How does rent control affect multifamily property marketing in Jersey City?</summary>
+            <div class="faq-body">Rent control may affect allowable rent increases and the property's financial potential. Sellers should verify the property's status and provide accurate information to interested buyers.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>4. What financial records should sellers prepare before listing a multifamily property?</summary>
+            <div class="faq-body">Sellers should gather rent records, lease agreements, security deposit information, utility bills, insurance records, property tax details, and maintenance expenses.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>5. How can a Listing Agent attract serious multifamily property investors?</summary>
+            <div class="faq-body">An agent can use accurate financial information, professional photography, detailed property descriptions, and targeted marketing. Clear documentation helps qualified buyers evaluate the opportunity.</div>
+          </details>
+
+        </div>
+      </section>
+
+      <!-- 11 Conclusion -->
+      <section class="block reveal" id="conclusion">
+        <div class="block-head">
+          <span class="block-num">11</span>
+          <h2>Conclusion</h2>
+        </div>
+        <p>Marketing multifamily properties with complicated rental agreements requires planning, accurate records, and strong communication. Sellers must consider tenant rights, lease obligations, rental income, maintenance concerns, and local requirements before listing their buildings. Addressing these matters early can help reduce confusion and improve buyer confidence.</p>
+        <p><a href="http://janicehall.realestate/" target="_blank" rel="noopener">Weichert, Realtors, Janice Hall, Broker / Salesperson</a> can help property owners organize the selling process and present their properties effectively. Working with a knowledgeable Listing Agent in Jersey City NJ can make it easier to navigate tenant concerns, prepare marketing materials, and connect with qualified buyers. A well-planned approach can help sellers move toward a more organized and successful property transaction.</p>
+      </section>
+
+    </article>
+
+    <!-- ==================== SIDEBAR ==================== -->
+    <aside class="sidebar">
+
+      <div class="side-card reveal">
+        <span class="side-label">Talk to Janice</span>
+        <h3>Weichert, Realtors<br />Janice Hall</h3>
+        <ul class="side-contact">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>273 Grove St, Jersey City, NJ 07302, United States</span>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+12012328577">(201) 232-8577</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+            <a href="mailto:janicenjrealtor@gmail.com">janicenjrealtor@gmail.com</a>
+          </li>
+        </ul>
+        <a class="btn btn-primary" href="tel:+12012328577">Call (201) 232-8577</a>
+      </div>
+
+      <div class="side-card toc-card reveal">
+        <span class="side-label">In This Article</span>
+        <ul class="toc">
+          <li><a href="#rental-structure">Rental Structure</a></li>
+          <li><a href="#lease-agreements">Lease Agreements &amp; Tenant Obligations</a></li>
+          <li><a href="#rent-control">Rent Control &amp; Local Rules</a></li>
+          <li><a href="#tenant-concerns">Tenant Concerns &amp; Showings</a></li>
+          <li><a href="#maintenance">Maintenance &amp; Compliance</a></li>
+          <li><a href="#financials">Rental Income &amp; Financials</a></li>
+          <li><a href="#marketing-strategy">Marketing Strategy</a></li>
+          <li><a href="#negotiations">Buyer Questions &amp; Negotiations</a></li>
+          <li><a href="#representation">Professional Representation</a></li>
+          <li><a href="#faq">Frequently Asked Questions</a></li>
+          <li><a href="#conclusion">Conclusion</a></li>
+        </ul>
+      </div>
+
+    </aside>
+
+  </div>
+</div>
+
+<!-- ============================ RELATED / INTERLINK SECTION ============================ -->
+<section class="related-section" id="related">
+  <div class="wrap">
+    <div class="related-head reveal">
+      <span class="eyebrow">Continue Reading</span>
+      <h2>Related Article From Our Blog</h2>
+      <p>Explore our previous guide for a deeper look at the legal and financial steps that protect a property transaction from start to finish.</p>
+    </div>
+
+    <a class="related-card reveal" href="https://adenpearce896.github.io/Real-Estate_Broker/" target="_blank" rel="noopener">
+      <span class="related-thumb" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      </span>
+
+      <span class="related-body">
+        <span class="related-label">Related Article · Recommended Read</span>
+        <span class="related-title">What Legal and Financial Challenges Should a Real Estate Broker Address Before Closing a Property Deal?</span>
+        <span class="related-desc">Agreeing on a price does not mean a property is ready to close. Buyers and sellers must still address title concerns, disclosures, loan approval, taxes, and closing costs.</span>
+      </span>
+
+      <span class="related-arrow" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+      </span>
+    </a>
+  </div>
+</section>
+
+<!-- ============================ MAP SECTION ============================ -->
+<section class="map-section" id="find-us">
+  <div class="wrap">
+    <div class="map-head reveal">
+      <span class="eyebrow">Find Us on Google Maps</span>
+      <h2>Visit Our Jersey City Office</h2>
+      <p>Stop by 273 Grove St, Jersey City, NJ 07302, United States — or use the map below for directions to our office.</p>
+    </div>
+
+    <div class="map-frame reveal">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2390.073615420981!2d-74.0443071!3d40.717706899999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25121dc1fcbf9%3A0xf35440e386880678!2sWeichert%2C%20Realtors%2C%20Janice%20Hall%2C%20Broker%20%2F%20Salesperson!5e1!3m2!1sen!2s!4v1797445547406!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CTA STRIP ============================ -->
+<section class="cta-strip">
+  <div class="wrap">
+    <div class="cta-inner reveal">
+      <h2>Ready to Market Your Multifamily Property?</h2>
+      <p>From lease documentation to investor-focused marketing, clear coordination and accurate records can make your sale smoother and more confident.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="tel:+12012328577">Call (201) 232-8577</a>
+        <a class="btn btn-ghost" href="mailto:janicenjrealtor@gmail.com">Email Janice</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="https://media-production.lp-cdn.com/cdn-cgi/image/format=auto%2Cquality=85%2Cfit=scale-down%2Cwidth=1920/https://media-production.lp-cdn.com/media/fbbbd203-33f8-4687-8cc3-cacabfef8595" alt="Weichert, Realtors, Janice Hall, Broker / Salesperson" />
+        <p>Weichert, Realtors, Janice Hall, Broker / Salesperson — helping buyers and sellers navigate every step of the closing process in Jersey City and beyond.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>273 Grove St, Jersey City,<br />NJ 07302, United States</li>
+          <li><a href="tel:+12012328577">(201) 232-8577</a></li>
+          <li><a href="mailto:janicenjrealtor@gmail.com">janicenjrealtor@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#rental-structure">Rental Structure</a></li>
+          <li><a href="#rent-control">Rent Control</a></li>
+          <li><a href="#financials">Rental Income</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Weichert, Realtors, Janice Hall, Broker / Salesperson. All rights reserved.</span>
+      <span>Jersey City Real Estate Brokerage</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   SCROLL REVEAL
+   ============================================================ */
+(function () {
+  var items = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    items.forEach(function (el) { el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+
+  items.forEach(function (el, i) {
+    el.style.transitionDelay = Math.min(i * 40, 240) + 'ms';
+    io.observe(el);
+  });
+})();
+
+/* ============================================================
+   READING PROGRESS BAR
+   ============================================================ */
+(function () {
+  var bar = document.getElementById('progress');
+  var header = document.getElementById('siteHeader');
+
+  function update() {
+    var doc = document.documentElement;
+    var scrollTop = window.pageYOffset || doc.scrollTop;
+    var scrollHeight = doc.scrollHeight - doc.clientHeight;
+    var pct = scrollHeight > 0 ? (scrollTop / scrollHeight) * 100 : 0;
+    bar.style.width = pct + '%';
+
+    if (scrollTop > 24) {
+      header.classList.add('scrolled');
+    } else {
+      header.classList.remove('scrolled');
+    }
+  }
+
+  window.addEventListener('scroll', update, { passive: true });
+  window.addEventListener('resize', update);
+  update();
+})();
+
+/* ============================================================
+   FAQ — ACCORDION (one open at a time)
+   ============================================================ */
+(function () {
+  var items = document.querySelectorAll('.faq-item');
+  items.forEach(function (item) {
+    item.addEventListener('toggle', function () {
+      if (item.open) {
+        items.forEach(function (other) {
+          if (other !== item) other.open = false;
+        });
+      }
+    });
+  });
+})();
+
+/* ============================================================
+   FOOTER YEAR
+   ============================================================ */
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
